@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stressbench"
+version = "1.0.0"
+license = {file = "LICENSE"}
+description = "MPHBNN training and flow stress evaluation with multi-fidelity neural networks"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.6"]
+train = ["torch>=2.2"]
+
+[project.scripts]
+stressbench = "stressbench.__main__:main"
+
+[tool.setuptools]
+packages = ["stressbench"]
+include-package-data = false
